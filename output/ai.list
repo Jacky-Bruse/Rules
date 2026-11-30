@@ -1,16 +1,16 @@
 # NAME: ai
 # AUTHOR: Jacky-Bruse
 # REPO: https://github.com/Jacky-Bruse/Rules
-# UPDATED: 2026-11-28 13:47:40
+# UPDATED: 2026-11-30 16:27:19
 # DOMAIN: 62
 # DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 131
+# DOMAIN-SUFFIX: 132
 # IP-ASN: 2
 # IP-CIDR: 5
 # IP-CIDR6: 2
 # OTHER: 3
 # PROCESS-NAME: 1
-# TOTAL: 215
+# TOTAL: 216
 
 AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
 AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net))
@@ -192,6 +192,7 @@ DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
